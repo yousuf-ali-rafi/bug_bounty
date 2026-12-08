@@ -74,7 +74,7 @@ subenum.sh -d target.com
 (file will create in root directory)
 
 
-github-subdomains -d tiqets.com -t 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
+github-subdomains -d tiqets.com -t $GITHUB_TOKEN
 
 So this is the easiest way to find the CORS misconfiguration
 ./vulnerability_check subdomains.txt
